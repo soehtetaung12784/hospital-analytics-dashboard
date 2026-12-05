@@ -20,19 +20,25 @@ An interactive, 100% offline-capable HTML executive dashboard uniting all four a
 ## Full Dashboard Previews
 
 ### Part 1: Descriptive Epidemiology
-![Dashboard Part 1 Descriptive](figures/dashboard_part1_descriptive.png)
+![Dashboard Part 1 Descriptive] <img width="4800" height="2940" alt="dashboard_part1_descriptive" src="https://github.com/user-attachments/assets/10abd0fa-8d55-4a86-8135-df1fff142669" />
+
 
 ### Part 2: Morbidity & Mortality Surveillance
-![Dashboard Part 2 Morbidity & Mortality](figures/dashboard_part2_morbidity_mortality.png)
+![Dashboard Part 2 Morbidity & Mortality] <img width="4800" height="2940" alt="dashboard_part2_morbidity_mortality" src="https://github.com/user-attachments/assets/6a6d5e3e-b658-431a-9952-f2e6e554661c" />
+
 
 ### Part 3: Hospital Operational Efficiency & Pabón Lasso
-![Dashboard Part 3 Efficiency & Pabón Lasso](figures/dashboard_part3_efficiency_pabon_lasso.png)
+![Dashboard Part 3 Efficiency & Pabón Lasso] <img width="4800" height="2940" alt="dashboard_part3_efficiency_pabon_lasso" src="https://github.com/user-attachments/assets/b2c873c3-c16c-45e6-8b5e-9b3b8c47a3cd" />
+
 
 ### Part 4: Multivariable Logistic Regression & In-Hospital Survival
-![Dashboard Part 4 Logistic & Survival](figures/dashboard_part4_logistic_survival.png)
+![Dashboard Part 4 Logistic & Survival] <img width="4800" height="2940" alt="dashboard_part4_logistic_survival" src="https://github.com/user-attachments/assets/f23523f9-5966-4541-bee4-7351ff669f10" />
+
 
 ### Part 5: Daily Operations & Active Bed Census Monitor
-![Dashboard Part 5 Daily Operations](figures/dashboard_part5_daily_operations.png)
+![Dashboard Part 5 Daily Operations] <img width="4800" height="2940" alt="dashboard_part5_daily_operations" src="https://github.com/user-attachments/assets/2e225b18-9490-4353-8e2a-7db3ff1190cc" />
+
+
 
 ---
 
